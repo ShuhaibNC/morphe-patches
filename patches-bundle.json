@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-05T12:57:44",
-  "description": "## [1.19.0-dev.1](https://github.com/ShuhaibNC/morphe-patches/compare/v1.18.0...v1.19.0-dev.1) (2026-12-05)\n\n### ✨ New Features\n\n* instagram lite ([3abb569](https://github.com/ShuhaibNC/morphe-patches/commit/3abb5690cc1c707bd5165cc84a36af5f3b8d1f27))",
-  "download_url": "https://github.com/ShuhaibNC/morphe-patches/releases/download/v1.19.0-dev.1/patches-1.19.0-dev.1.mpp",
+  "created_at": "2026-12-05T13:00:40",
+  "description": "## [1.19.0](https://github.com/ShuhaibNC/morphe-patches/compare/v1.18.0...v1.19.0) (2026-12-05)\n\n### ✨ New Features\n\n* instagram lite ([3abb569](https://github.com/ShuhaibNC/morphe-patches/commit/3abb5690cc1c707bd5165cc84a36af5f3b8d1f27))",
+  "download_url": "https://github.com/ShuhaibNC/morphe-patches/releases/download/v1.19.0/patches-1.19.0.mpp",
   "signature_download_url": "",
-  "version": "1.19.0-dev.1"
+  "version": "1.19.0"
 }
